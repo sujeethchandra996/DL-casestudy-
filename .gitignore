@@ -1,0 +1,7 @@
+
+.ipynb_checkpoints
+savedmodel
+tfjs
+
+resnet50_freshness_best_model.keras
+resnet50-freshness-detection.keras
